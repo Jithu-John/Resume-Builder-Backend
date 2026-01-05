@@ -1,0 +1,133 @@
+{
+  "all-resumes": [
+    {
+      "id": "069d",
+      "proffectionalData": {
+        "name": "athu",
+        "jobTitle": "hgkjhfjhh",
+        "location": "hgjhf",
+        "email": "hgjhjh",
+        "phone": "hghgkhg",
+        "github": "khgkhgkhgl",
+        "linkedin": "khgkhgkhgklh",
+        "portfolio": "hhlkhglk"
+      },
+      "educationData": {
+        "course": "gfhgfk",
+        "college": "fhjhfhjfjhf",
+        "university": "hgjhgflhklhf",
+        "year": "hjhfkjfy"
+      },
+      "experienceData": {
+        "jobRole": "fugff",
+        "company": "hjhfjh",
+        "jobLocation": "fjkhfjhfkjhf",
+        "duration": "kjhfkjhf"
+      },
+      "skills": [
+        "HTML",
+        "CSS",
+        "JAVASCRIPT",
+        "REACT"
+      ],
+      "summary": "ftfiffhfkjgfjf fjkj fuy g"
+    },
+    {
+      "id": "44aa",
+      "proffectionalData": {
+        "name": "john Varhese",
+        "jobTitle": "hojgo",
+        "location": "joojoj",
+        "email": "guyiy",
+        "phone": "gigigig",
+        "github": "igigig",
+        "linkedin": "iugigiug",
+        "portfolio": "iuiugiu"
+      },
+      "educationData": {
+        "course": "hgigi",
+        "college": "giugiug",
+        "university": "iugiugiug",
+        "year": "giugiu"
+      },
+      "experienceData": {
+        "jobRole": "ufuyfu",
+        "company": "yfuu",
+        "jobLocation": "uhh",
+        "duration": "jhjhh"
+      },
+      "skills": [
+        "HTML",
+        "CSS",
+        "JAVASCRIPT",
+        "REACT",
+        "NODE"
+      ],
+      "summary": "yfiyfyiyfiygiygiygi"
+    },
+    {
+      "id": "efa1",
+      "proffectionalData": {
+        "name": "Athulya Manoj",
+        "jobTitle": "Developer",
+        "location": "kottayam",
+        "email": "athu@gmail.com",
+        "phone": "789456132",
+        "github": "athu@gmail.com",
+        "linkedin": "athu@gmail.com",
+        "portfolio": "athu@gmail.com"
+      },
+      "educationData": {
+        "course": "Msc CS",
+        "college": "MGU",
+        "university": "MGU",
+        "year": "2025"
+      },
+      "experienceData": {
+        "jobRole": "MEARN",
+        "company": "Luminar",
+        "jobLocation": "Kakkanad",
+        "duration": "6 month"
+      },
+      "skills": [
+        "HTML",
+        "CSS",
+        "JAVASCRIPT",
+        "REACT",
+        "NODE",
+        "BOOTSTRAP"
+      ],
+      "summary": "A developer resume summary should be a concise, 2-3 sentence overview highlighting key skills, years of experience, major accomplishments (e.g., improved performance by X%), and core strengths like problem-solving or teamwork, tailored to the job by mentioning relevant languages (Java, Python, etc.) and specializations (front-end, full-stack) to show how you deliver business value. \nKey Components:\nWho You Are: \"Full-Stack Developer,\" \"Software Engineer,\" etc..\nExperience Level: Mention years of experience (e.g., \"10+ years\").\nKey Skills: List top programming languages, frameworks (JavaScript, React, Node.js), and tools.\nAchievements (Quantified): Show impact with metrics (e.g., \"reduced load times by 30%\").\nSpecialization/Focus: Front-end, back-end, cloud, databases, or Agile/Scrum.\nSoft Skills: Problem-solving, teamwork, communication, self-management, adaptability. \nExamples:\nExperienced: \"Full-Stack Software Developer with 9 years of experience architecting scalable applications, specializing in performance optimization and leading cross-functional teams to deliver user-centered solutions; reduced load times by 65% through strategic refactoring\".\nMid-Level: \"Motivated developer with 5+ years in web and cloud development, skilled in NodeJS and SQL, driving database design and cross-departmental collaboration to deliver efficient information systems\".\nEntry-Level: \"Creative and enthusiastic Computer Science graduate with strong command of Java, Python, C++, and SDLC, eager to apply scalable application development skills within a collaborative team environment\". \nSoftware engineer - Resume Objectives & Summaries (2026)\nSummary examples * Analytical and passionate Programmer offering two years of experience in code creation and software development...\n\n"
+    },
+    {
+      "id": "3898",
+      "proffectionalData": {
+        "name": "gih",
+        "jobTitle": "ihgig",
+        "location": "igigi",
+        "email": "kjkjgj",
+        "phone": "7894561320",
+        "github": "https://www.npmjs.com/package/json-server",
+        "linkedin": "https://www.npmjs.com/package/json-server",
+        "portfolio": "https://www.npmjs.com/package/json-server"
+      },
+      "educationData": {
+        "course": "hgkgh",
+        "college": "khghg",
+        "university": "hgkggk",
+        "year": "ghkhg"
+      },
+      "experienceData": {
+        "jobRole": "ghkh",
+        "company": "gkjkgj",
+        "jobLocation": "kgkjkj",
+        "duration": "kjgkjk"
+      },
+      "skills": [
+        "HTML",
+        "JAVASCRIPT"
+      ],
+      "summary": "gigiuioh"
+    }
+  ]
+}
